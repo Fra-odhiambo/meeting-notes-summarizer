@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains secrets — never commit)
+.env
+
+# Build output
+dist/
+build/
+
+# Database file (generated at runtime)
+server/db/data.json
+
+# OS / editor junk
+.DS_Store
+*.log
+.vscode/
